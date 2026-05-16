@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Monthly Budget Planner</h1>
+
+    <div class="month-nav">
+      <button id="prev-month">&#8592;</button>
+      <span id="current-month"></span>
+      <button id="next-month">&#8594;</button>
+    </div>
+
+    <div class="income-section">
+      <label>Take Home: <input type="number" id="take-home" step="0.01" placeholder="0.00"></label>
+      <label>Div. Income: <input type="number" id="div-income" step="0.01" placeholder="0.00"></label>
+    </div>
+
+    <table id="budget-table">
+      <thead>
+        <tr>
+          <th>Monthly Expenses</th>
+          <th>Dollars</th>
+          <th>Percentage</th>
+          <th>Annually</th>
+        </tr>
+      </thead>
+      <tbody id="expense-rows"></tbody>
+      <tfoot id="summary-rows"></tfoot>
+    </table>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
